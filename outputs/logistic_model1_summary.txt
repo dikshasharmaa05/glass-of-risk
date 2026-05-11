@@ -1,0 +1,21 @@
+LOGISTIC REGRESSION MODEL 1: High Cases ~ Alcohol
+==================================================
+
+
+Call:
+glm(formula = high_cases ~ alcgp_num, family = binomial(link = "logit"), 
+    data = df_model)
+
+Coefficients:
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept)  -0.6290     0.5226  -1.203    0.229
+alcgp_num     0.2374     0.1936   1.226    0.220
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 121.95  on 87  degrees of freedom
+Residual deviance: 120.42  on 86  degrees of freedom
+AIC: 124.42
+
+Number of Fisher Scoring iterations: 4
+

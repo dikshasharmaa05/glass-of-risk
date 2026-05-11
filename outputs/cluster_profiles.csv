@@ -1,0 +1,4 @@
+"cluster_kmeans","n_groups","avg_ncases","avg_ncontrols","avg_case_rate","dominant_agegp","dominant_alcgp","dominant_tobgp"
+"1",29,0.21,5.86,0.0204,"25-34","0-39g/day","20-29"
+"2",17,3.76,28.71,0.1366,"45-54","0-39g/day","0-9g/day"
+"3",42,3.1,2.79,0.6573,"55-64","120+","10-19"

@@ -1,0 +1,30 @@
+# Cursor / IDE (do not publish editor metadata)
+.cursor/
+**/.cursor/
+.cursorrules
+.cursorignore
+.cursor/**
+
+# VS Code (optional; uncomment if you do not want these either)
+# .vscode/
+
+# R local / session files
+.Rhistory
+**/.Rhistory
+.RData
+.RDataTmp
+.Rapp.history
+*.Rproj
+.Rproj.user/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# R graphics device spill (local)
+Rplots.pdf
+
+# Logs / temp
+*.log
+~$*

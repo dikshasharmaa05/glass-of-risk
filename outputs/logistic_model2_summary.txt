@@ -1,0 +1,37 @@
+LOGISTIC REGRESSION MODEL 2: High Cases ~ Alcohol + Tobacco + Age
+==================================================================
+
+
+Call:
+glm(formula = high_cases ~ alcgp_num + tobgp_num + agegp_num, 
+    family = binomial(link = "logit"), data = df_model)
+
+Coefficients:
+            Estimate Std. Error z value Pr(>|z|)   
+(Intercept)  -1.7011     0.9413  -1.807  0.07073 . 
+alcgp_num     0.2758     0.2104   1.311  0.18995   
+tobgp_num    -0.2667     0.2104  -1.268  0.20498   
+agegp_num     0.4769     0.1511   3.157  0.00159 **
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 121.95  on 87  degrees of freedom
+Residual deviance: 107.11  on 84  degrees of freedom
+AIC: 115.11
+
+Number of Fisher Scoring iterations: 4
+
+
+
+Model Comparison:
+Analysis of Deviance Table
+
+Model 1: high_cases ~ alcgp_num
+Model 2: high_cases ~ alcgp_num + tobgp_num + agegp_num
+  Resid. Df Resid. Dev Df Deviance Pr(>Chi)   
+1        86     120.42                        
+2        84     107.11  2   13.314 0.001285 **
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
